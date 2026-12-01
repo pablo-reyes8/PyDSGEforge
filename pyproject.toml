@@ -30,7 +30,7 @@ dependencies = [
     "sympy>=1.14.0",
     "pandas>=2.3.3",
     "matplotlib>=3.10.9",
-    "PyYAML>=6.0.3",
+    "PyYAML>=6.0.4",
 ]
 
 [project.optional-dependencies]
@@ -39,7 +39,7 @@ dev = [
     "pre-commit>=4.6.2",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
-    "ruff>=0.17.3",
+    "ruff>=0.17.6",
 ]
 speed = [
     "numba>=0.68.1",
